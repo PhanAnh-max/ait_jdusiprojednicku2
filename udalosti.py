@@ -6,6 +6,7 @@ class Udalost:
         hh, mm = cas.split(":")
         self.cas = datetime.datetime.now().replace(hour=int(hh), minute=int(mm))
         self.nazev = nazev
+        print("Ahoj")
 
 
 if __name__ == "__main__":
